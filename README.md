@@ -40,4 +40,4 @@ Once the webcam window opens, the application will detect your face and display 
 
 ## 👤 Author
 
-Mohammad Poursafari - My GitHub Profile
+Mohammad Poursafari - [My GitHub Profile](https://github.com/mohammad-poursafari)
